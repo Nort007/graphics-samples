@@ -94,10 +94,10 @@ public class LogView extends AppCompatTextView implements LogNode {
 
         // In case this was originally called from an AsyncTask or some other off-UI thread,
         // make sure the update occurs within the UI thread.
-        ((Activity) getContext()).runOnUiThread( (new Thread(() -> {
+        ((Activity) getContext()).runOnUiThread(() -> {
             // Display the text we just generated within the LogView.
             appendToLog(outputBuilder.toString());
-        })));
+        });
 
         if (mNext != null) {
             mNext.println(priority, tag, msg, tr);
