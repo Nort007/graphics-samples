@@ -32,7 +32,7 @@ class SurfaceViewVideoPlayerHDR : SurfaceViewVideoPlayer() {
     private fun isHDRSupported(): Boolean {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
             val hdrCapabilities = display?.hdrCapabilities
-            val types: IntArray = hdrCapabilities?.supportedHdrTypes ?: IntArray(0)
+            val types: IntArray =  IntArray(0)
             if (types.isNotEmpty()) {
                 val typeToName: Map<Int, String> =
                     hashMapOf(
